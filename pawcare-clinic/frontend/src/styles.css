@@ -1,0 +1,43 @@
+﻿* { box-sizing:border-box }
+body { margin:0; font:14px/1.45 "Segoe UI",sans-serif; color:#193139; background:#f1f6f5 }
+main { width:min(1440px,96%); margin:auto; padding-bottom:32px }
+header,.row,form,[role=alert] { display:flex; align-items:center; gap:10px; flex-wrap:wrap }
+header,.row,[role=alert] { justify-content:space-between }
+header { border-bottom:1px solid #d0dfdc; padding:14px 0; color:#12685c }
+h1,h3,p { margin:0 }
+h1 { font-size:24px; letter-spacing:-1px }
+h1 span { background:#106c60; color:white; padding:2px 7px; border-radius:9px }
+h2 { font-size:28px; margin:20px 0 16px }
+h3 { font-size:18px }
+section,dialog { border:1px solid #dae6e2; background:white; border-radius:14px; padding:20px; margin-bottom:16px; box-shadow:0 3px 10px #10373005 }
+.create { margin-top:14px; align-items:end }
+label { display:grid; gap:5px; font-weight:600; flex:auto; font-size:13px }
+input,select,button { border:1px solid #cedbd9; padding:9px 11px; font:inherit; font-weight:400; border-radius:8px; background:white; color:inherit; min-height:40px }
+button { cursor:pointer; background:#08685b; color:white; font-weight:600; border:0; padding:9px 16px }
+button:hover { background:#054d45 }
+button:disabled { opacity:.55; cursor:wait }
+.scroll { overflow:auto; margin:16px -20px -12px }
+table { width:100%; border-collapse:collapse; white-space:nowrap; font-size:13px }
+td,th { text-align:left; padding:10px; border-bottom:1px solid #edf1f0 }
+th, .metrics div, article { background:#f4f8f7; color:#476060 }
+th:first-child,td:first-child { padding-left:20px }
+small { display:block; font-size:12px; color:#56706e }
+td span { padding:4px 9px; border-radius:16px; font-weight:600; font-size:12px }
+.BOOKED { background:#e3efff; color:#245897 }
+.CANCELLED { background:#eeefef; color:#596668 }
+.COMPLETED,.success { background:#daf6e9; color:#13624b }
+.link { color:#07695f; background:transparent; padding:6px; min-height:30px }
+.link:hover { background:#eef5f3 }
+.cancel { color:#b03637 }
+.metrics { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); margin-top:16px }
+.metrics div,article { padding:14px; border-radius:9px }
+.metrics strong { display:block; color:#153f39; font-size:17px; margin-top:5px }
+.metrics div:last-child,.metrics div:last-child strong { background:#09685b; color:white }
+progress { width:100%; accent-color:#167964 }
+dialog { margin:auto; color:inherit; width:min(420px,95%) }
+dialog::backdrop { background:#062b3277 }
+dialog form { display:grid; margin-top:16px }
+dialog p { margin:10px 0 }
+.error { background:#ffedea; color:#a22f21; padding:8px }
+[role=alert] { position:sticky; top:8px; z-index:1; padding:10px 14px; margin-bottom:12px; border-radius:10px }
+@media(max-width:700px) { label,.create button { width:100% } section {padding:14px} .scroll {margin:12px -14px 0} }
